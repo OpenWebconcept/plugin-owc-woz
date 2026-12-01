@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "owc-woz/woz-objects-table",
+  "version": "1.0.0",
+  "title": "WOZ-objecten overzicht",
+  "category": "widgets",
+  "icon": "building",
+  "description": "Toont de WOZ-objecten van de ingelogde gebruiker (DigiD of eHerkenning) met de meest recente WOZ-waarde.",
+  "keywords": [
+    "woz",
+    "waarde",
+    "belasting"
+  ],
+  "textdomain": "owc-woz",
+  "attributes": {},
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css"
+}

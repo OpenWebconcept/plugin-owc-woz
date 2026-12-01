@@ -1,0 +1,59 @@
+{
+    "_embedded": {
+        "wozObjecten": [
+            {
+                "identificatie": "800000000010",
+                "aanduiding": {
+                    "straat": "Voorbeeldstraat",
+                    "huisnummer": 12,
+                    "postcode": "1234AB",
+                    "woonplaats": "Voorbeeldstad",
+                    "nummeraanduidingIdentificatie": "0000200000000001"
+                },
+                "belanghebbendeEigenaar": {
+                    "naam": "Voorbeeld Eigenaar B.V.",
+                    "kvkNummer": "12345678"
+                },
+                "belanghebbendeGebruiker": {
+                    "naam": "Voorbeeld Gebruiker",
+                    "burgerservicenummer": "999990019"
+                },
+                "adresseerbaarObjectIdentificaties": [
+                    "0000010000000001"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "/wozobjecten/800000000010"
+                    }
+                },
+                "waarden": [
+                    {
+                        "vastgesteldeWaarde": 290000,
+                        "waardepeildatum": "2023-01-01",
+                        "indicatieBezwaarBeroep": false
+                    },
+                    {
+                        "vastgesteldeWaarde": 310000,
+                        "waardepeildatum": "2025-01-01",
+                        "indicatieBezwaarBeroep": false
+                    },
+                    {
+                        "vastgesteldeWaarde": 300000,
+                        "waardepeildatum": "2024-01-01",
+                        "indicatieBezwaarBeroep": false
+                    }
+                ],
+                "kadastraalOnroerendeZaken": [
+                    {
+                        "identificatie": "10000000000001"
+                    }
+                ]
+            }
+        ]
+    },
+    "_links": {
+        "self": {
+            "href": "/wozobjecten?kvkNummer=12345678"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "type": "https://www.rfc-editor.org/rfc/rfc7231#section-6.5.1",
+    "title": "U bent niet geautoriseerd voor deze operatie.",
+    "status": 403,
+    "detail": "Verzoek met kvkNummer 69599084 en postcode 1234AB is mislukt.",
+    "instance": "https://lab.api.mijniconnect.nl/iconnect/apihcwoz/v1/wozobjecten?kvkNummer=69599084",
+    "code": "unauthorized"
+}

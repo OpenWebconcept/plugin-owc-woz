@@ -1,0 +1,61 @@
+{
+    "_links": {},
+    "_embedded": {
+        "kadastraalOnroerendeZaken": [
+            {
+                "identificatie": "10000000000006",
+                "domein": "NL.IMKAD.KadastraalObject",
+                "type": "perceel",
+                "kadastraleAanduiding": "Voorbeeld A 1",
+                "koopsom": {
+                    "koopsom": 300000,
+                    "koopjaar": 2015
+                },
+                "zakelijkGerechtigdeIdentificaties": [
+                    "99999999999"
+                ],
+                "plaatscoordinaten": {
+                    "type": "Point",
+                    "coordinates": [
+                        100000.0,
+                        400000.0
+                    ]
+                },
+                "_links": {
+                    "self": {
+                        "href": "/kadastraalonroerendezaken/10000000000006"
+                    }
+                },
+                "adressen": [
+                    {
+                        "straat": "Voorbeeldstraat",
+                        "huisnummer": 1,
+                        "postcode": "1234AB",
+                        "woonplaats": "Voorbeeldstad",
+                        "nummeraanduidingIdentificatie": "123",
+                        "adresregel1": "Voorbeeldstraat 1",
+                        "adresregel2": "1234AB Voorbeeldstad",
+                        "koppelingswijze": {
+                            "code": "ADM_GEO",
+                            "waarde": "administratief en geometrisch"
+                        },
+                        "adresseerbaarObjectIdentificatie": "0000010000000001"
+                    },
+                    {
+                        "straat": "Voorbeeldstraat",
+                        "huisnummer": 2,
+                        "postcode": "1234AB",
+                        "woonplaats": "Voorbeeldstad",
+                        "adresregel1": "Voorbeeldstraat 2",
+                        "adresregel2": "1234AB Voorbeeldstad",
+                        "koppelingswijze": {
+                            "code": "ADM_GEO",
+                            "waarde": "administratief en geometrisch"
+                        },
+                        "adresseerbaarObjectIdentificatie": "0000010000000001"
+                    }
+                ]
+            }
+        ]
+    }
+}

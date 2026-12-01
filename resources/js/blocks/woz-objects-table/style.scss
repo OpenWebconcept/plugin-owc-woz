@@ -1,0 +1,80 @@
+/**
+ * The table uses the markup of the core table block (figure.wp-block-table), so the theme's table styling
+ * applies. These rules are a fallback only: they are wrapped in :where() (specificity 0) so any theme rule wins.
+ * The only exception is the alignment of the value column, which needs to beat a theme's `thead th { text-align: left }`.
+ *
+ * Colours come from custom properties with a fallback; they are never declared here, so a theme can set
+ * --owc-woz-border-color and --owc-woz-message-* on :root or any ancestor.
+ */
+
+:where(.owc-woz-objects-table__table) {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+:where(.owc-woz-objects-table__table) :where(th, td) {
+	padding: 0.5rem 0.75rem;
+	text-align: left;
+	vertical-align: top;
+	border-bottom: 1px solid var(--owc-woz-border-color, rgba(0, 0, 0, 0.15));
+}
+
+.owc-woz-objects-table .owc-woz-objects-table__value {
+	text-align: right;
+	white-space: nowrap;
+}
+
+:where(.owc-woz-objects-table__message) {
+	margin: 0 0 1rem;
+	padding: 0.75rem 1rem;
+	border-left: 4px solid var(--owc-woz-message-border-color, rgba(0, 0, 0, 0.3));
+	background: var(--owc-woz-message-background, rgba(0, 0, 0, 0.04));
+}
+
+:where(.owc-woz-objects-table__message--error, .owc-woz-objects-table__message--unavailable) {
+	border-left-color: var(--owc-woz-message-error-border-color, #d92d20);
+	background: var(--owc-woz-message-error-background, #fef3f2);
+}
+
+:where(.owc-woz-objects-table__message--partial) {
+	border-left-color: var(--owc-woz-message-warning-border-color, #dc6803);
+	background: var(--owc-woz-message-warning-background, #fffaeb);
+}
+
+:where(.owc-woz-objects-table--placeholder) {
+	padding: 1rem;
+	border: 1px dashed var(--owc-woz-border-color, rgba(0, 0, 0, 0.15));
+}
+
+@media (max-width: 600px) {
+	:where(.owc-woz-objects-table__table) :where(thead) {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+		white-space: nowrap;
+	}
+
+	:where(.owc-woz-objects-table__table) :where(tr) {
+		display: block;
+		margin-bottom: 1rem;
+	}
+
+	:where(.owc-woz-objects-table__table) :where(td) {
+		display: flex;
+		justify-content: space-between;
+		gap: 1rem;
+		overflow-wrap: anywhere;
+	}
+
+	:where(.owc-woz-objects-table__table) :where(td)::before {
+		content: attr(data-label);
+		font-weight: 600;
+		text-align: left;
+	}
+
+	.owc-woz-objects-table .owc-woz-objects-table__value {
+		white-space: normal;
+	}
+}

@@ -1,0 +1,16 @@
+{
+    "type": "https://www.rfc-editor.org/rfc/rfc7231#section-6.5.1",
+    "title": "Ten minste één parameter moet worden opgegeven.",
+    "status": 400,
+    "detail": "Verzoek met kvkNummer 69599084 en postcode 1234AB is mislukt.",
+    "instance": "https://lab.api.mijniconnect.nl/iconnect/apihcwoz/v1/wozobjecten?kvkNummer=69599084",
+    "code": "paramsValidation",
+    "invalidParams": [
+        {
+            "type": "https://www.vng.nl/realisatie/api/validaties/pattern",
+            "name": "kvkNummer",
+            "code": "pattern",
+            "reason": "Waarde 69599084X voldoet niet aan patroon ^[0-9]{8}$."
+        }
+    ]
+}

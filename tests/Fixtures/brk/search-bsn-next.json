@@ -1,0 +1,55 @@
+{
+    "_links": {
+        "self": {
+            "href": "/kadastraalonroerendezaken"
+        },
+        "next": {
+            "href": "/kadastraalonroerendezaken?page=2"
+        }
+    },
+    "_embedded": {
+        "kadastraalOnroerendeZaken": [
+            {
+                "identificatie": "10000000000001",
+                "domein": "NL.IMKAD.KadastraalObject",
+                "type": "perceel",
+                "kadastraleAanduiding": "Voorbeeld A 1",
+                "koopsom": {
+                    "koopsom": 300000,
+                    "koopjaar": 2015
+                },
+                "zakelijkGerechtigdeIdentificaties": [
+                    "99999999999"
+                ],
+                "plaatscoordinaten": {
+                    "type": "Point",
+                    "coordinates": [
+                        100000.0,
+                        400000.0
+                    ]
+                },
+                "_links": {
+                    "self": {
+                        "href": "/kadastraalonroerendezaken/10000000000001"
+                    }
+                },
+                "adressen": [
+                    {
+                        "straat": "Voorbeeldstraat",
+                        "huisnummer": 12,
+                        "postcode": "1234AB",
+                        "woonplaats": "Voorbeeldstad",
+                        "nummeraanduidingIdentificatie": "0000200000000001",
+                        "adresregel1": "Voorbeeldstraat 12",
+                        "adresregel2": "1234AB Voorbeeldstad",
+                        "koppelingswijze": {
+                            "code": "ADM_GEO",
+                            "waarde": "administratief en geometrisch"
+                        },
+                        "adresseerbaarObjectIdentificatie": "0000010000000001"
+                    }
+                ]
+            }
+        ]
+    }
+}

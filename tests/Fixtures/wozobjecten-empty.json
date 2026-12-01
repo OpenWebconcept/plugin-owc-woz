@@ -1,0 +1,10 @@
+{
+    "_embedded": {
+        "wozObjecten": []
+    },
+    "_links": {
+        "self": {
+            "href": "/wozobjecten"
+        }
+    }
+}

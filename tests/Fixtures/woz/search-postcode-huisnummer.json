@@ -1,0 +1,46 @@
+{
+    "_embedded": {
+        "wozObjecten": [
+            {
+                "identificatie": "800000000020",
+                "aanduiding": {
+                    "straat": "Voorbeeldstraat",
+                    "huisnummer": 12,
+                    "postcode": "1234AB",
+                    "woonplaats": "Voorbeeldstad",
+                    "nummeraanduidingIdentificatie": "0000200000000001",
+                    "huisletter": "A",
+                    "huisnummertoevoeging": "2"
+                },
+                "belanghebbendeEigenaar": {
+                    "naam": "Voorbeeld Eigenaar B.V.",
+                    "kvkNummer": "12345678"
+                },
+                "belanghebbendeGebruiker": {
+                    "naam": "Voorbeeld Gebruiker",
+                    "burgerservicenummer": "999990019"
+                },
+                "adresseerbaarObjectIdentificaties": [
+                    "0000010000000001"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "/wozobjecten/800000000020"
+                    }
+                },
+                "waarden": [
+                    {
+                        "vastgesteldeWaarde": 275000,
+                        "waardepeildatum": "2025-01-01",
+                        "indicatieBezwaarBeroep": false
+                    }
+                ]
+            }
+        ]
+    },
+    "_links": {
+        "self": {
+            "href": "/wozobjecten?kvkNummer=12345678"
+        }
+    }
+}

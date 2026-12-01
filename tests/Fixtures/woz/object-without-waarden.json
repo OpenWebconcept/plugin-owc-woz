@@ -1,0 +1,26 @@
+{
+    "identificatie": "800000000030",
+    "aanduiding": {
+        "straat": "Voorbeeldstraat",
+        "huisnummer": 12,
+        "postcode": "1234AB",
+        "woonplaats": "Voorbeeldstad",
+        "nummeraanduidingIdentificatie": "0000200000000001"
+    },
+    "belanghebbendeEigenaar": {
+        "naam": "Voorbeeld Eigenaar B.V.",
+        "kvkNummer": "12345678"
+    },
+    "belanghebbendeGebruiker": {
+        "naam": "Voorbeeld Gebruiker",
+        "burgerservicenummer": "999990019"
+    },
+    "adresseerbaarObjectIdentificaties": [
+        "0000010000000001"
+    ],
+    "_links": {
+        "self": {
+            "href": "/wozobjecten/800000000030"
+        }
+    }
+}

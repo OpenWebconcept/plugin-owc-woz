@@ -1,0 +1,21 @@
+{
+	"name": "owc-woz",
+	"version": "1.0.0",
+	"description": "Toont WOZ-gegevens van de ingelogde gebruiker via de Haal Centraal WOZ-API van iConnect",
+	"author": "Yard | Digital Agency",
+	"license": "EUPL-1.2",
+	"private": true,
+	"scripts": {
+		"build": "wp-scripts build --webpack-src-dir=resources/js/blocks --output-path=build",
+		"start": "wp-scripts start --webpack-src-dir=resources/js/blocks --output-path=build",
+		"format": "wp-scripts format",
+		"lint:js": "wp-scripts lint-js",
+		"lint:css": "wp-scripts lint-style"
+	},
+	"devDependencies": {
+		"@wordpress/block-editor": "^20.0.0",
+		"@wordpress/blocks": "^17.1.0",
+		"@wordpress/scripts": "^31.2.0",
+		"@wordpress/server-side-render": "^7.1.0"
+	}
+}
