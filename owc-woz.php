@@ -6,7 +6,7 @@ declare(strict_types=1);
  * Plugin Name:       OWC WOZ
  * Plugin URI:        https://www.openwebconcept.nl/
  * Description:       Toont de WOZ-gegevens van de ingelogde gebruiker (DigiD of eHerkenning) via de Haal Centraal WOZ-API van iConnect.
- * Version:           1.0.0
+ * Version:           0.1.0
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Requires Plugins:  gravityforms
@@ -25,7 +25,7 @@ if (! defined('WPINC')) {
     die;
 }
 
-define('OWC_WOZ_VERSION', '1.0.0');
+define('OWC_WOZ_VERSION', '0.1.0');
 define('OWC_WOZ_PLUGIN_NAME', 'OWC WOZ');
 define('OWC_WOZ_PLUGIN_SLUG', 'owc-woz');
 define('OWC_WOZ_TEXT_DOMAIN', 'owc-woz');

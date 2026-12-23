@@ -77,7 +77,7 @@ De WOZ-API kan niet zoeken op BSN. Bij DigiD gebruikt de plugin daarom twee bron
    - Alle zakelijke rechten tellen mee: eigendom, maar ook bijvoorbeeld erfpacht en vruchtgebruik.
    - Per burger worden maximaal 25 adressen opgezocht (`owcwoz::brk/max-addresses`); bij meer is het resultaat onvolledig.
    - Vereist een aanmelding van de gemeente bij het Kadaster en een BRK-aansluiting via iConnect. Mogelijk kost elke BRK-bevraging geld; zet daarom de cache aan.
-2. **Woonadres** (als de plugin Prefill Gravity Forms ≥ 2.2.0 actief is met het Gebruikersmodel aan): het WOZ-object op het BRP-woonadres, gezocht op de BAG-nummeraanduiding of anders op postcode + huisnummer (+ huisletter en toevoeging). Deze bron is nodig voor huurders, die geen kadastrale zaken hebben.
+2. **Woonadres** (als de plugin Prefill Gravity Forms ≥ 3.0.0 actief is met het Gebruikersmodel aan): het WOZ-object op het BRP-woonadres, gezocht op de BAG-nummeraanduiding of anders op postcode + huisnummer (+ huisletter en toevoeging). Deze bron is nodig voor huurders, die geen kadastrale zaken hebben.
 
 Faalt één bron terwijl de andere objecten oplevert, dan toont het blok die objecten met de melding dat de lijst mogelijk onvolledig is; zo'n resultaat wordt niet gecachet. Staat BRK uit en ontbreekt de prefill-plugin of het Gebruikersmodel, dan is de DigiD-route niet beschikbaar en krijgen beheerders een melding (uit te zetten met `owcwoz::notice/prefill-unavailable`).
 
@@ -135,14 +135,14 @@ npm ci && npm run build
 
 ### Testidentiteit
 
-Buiten productie (`WP_ENVIRONMENT_TYPE` is niet `production`) kan een ingelogde gebruiker worden gesimuleerd met een omgevingsvariabele, bijvoorbeeld in `.env`:
+Alleen op een lokale of ontwikkelomgeving (`WP_ENVIRONMENT_TYPE` is `local` of `development`) kan een ingelogde gebruiker worden gesimuleerd met een omgevingsvariabele, bijvoorbeeld in `.env`:
 
 ```sh
 OWC_WOZ_FAKE_KVK=12345678     # eHerkenning, 8 cijfers
 OWC_WOZ_FAKE_BSN=999990019    # DigiD, gebruik alleen test-BSN's
 ```
 
-Een geldige `OWC_WOZ_FAKE_KVK` gaat voor op `OWC_WOZ_FAKE_BSN` en op echte sessies. In productie worden deze variabelen genegeerd.
+Een geldige `OWC_WOZ_FAKE_KVK` gaat voor op `OWC_WOZ_FAKE_BSN` en op echte sessies. Op andere omgevingen, zoals `staging` en `production`, worden deze variabelen genegeerd.
 
 ## Hooks
 
