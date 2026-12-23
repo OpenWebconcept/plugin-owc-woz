@@ -1,6 +1,6 @@
 {
 	"name": "owc-woz",
-	"version": "1.0.0",
+	"version": "0.1.0",
 	"description": "Toont WOZ-gegevens van de ingelogde gebruiker via de Haal Centraal WOZ-API van iConnect",
 	"author": "Yard | Digital Agency",
 	"license": "EUPL-1.2",

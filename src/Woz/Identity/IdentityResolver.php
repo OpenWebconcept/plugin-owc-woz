@@ -62,11 +62,11 @@ class IdentityResolver
     }
 
     /**
-     * Development overrides OWC_WOZ_FAKE_KVK / OWC_WOZ_FAKE_BSN, never in production.
+     * Development overrides OWC_WOZ_FAKE_KVK / OWC_WOZ_FAKE_BSN, only in a local or development environment.
      */
     private function fromEnvironment(): ?Identity
     {
-        if ('production' === wp_get_environment_type()) {
+        if (! in_array(wp_get_environment_type(), ['local', 'development'], true)) {
             return null;
         }
 

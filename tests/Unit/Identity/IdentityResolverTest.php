@@ -79,7 +79,7 @@ final class IdentityResolverTest extends TestCase
         $this->assertSame('bsn', $identity?->type());
     }
 
-    public function test_fake_kvk_outside_production(): void
+    public function test_fake_kvk_in_local_environment(): void
     {
         $_ENV['OWC_WOZ_FAKE_KVK'] = '69599084';
 
@@ -89,7 +89,7 @@ final class IdentityResolverTest extends TestCase
         $this->assertSame('69599084', $identity?->value());
     }
 
-    public function test_fake_bsn_via_getenv_outside_production(): void
+    public function test_fake_bsn_via_getenv_in_development_environment(): void
     {
         putenv('OWC_WOZ_FAKE_BSN=999993653');
 
@@ -101,6 +101,14 @@ final class IdentityResolverTest extends TestCase
         $_ENV['OWC_WOZ_FAKE_KVK'] = '69599084';
 
         $this->assertSame('bsn', $this->resolver([$this->source('', '999993653')])->resolve()?->type());
+    }
+
+    public function test_fake_is_ignored_in_staging(): void
+    {
+        $_ENV['OWC_WOZ_FAKE_KVK'] = '69599084';
+        $_ENV['OWC_WOZ_FAKE_BSN'] = '999990019';
+
+        $this->assertNull($this->resolver([], 'staging')->resolve());
     }
 
     public function test_invalid_fake_is_ignored(): void

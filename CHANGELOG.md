@@ -1,6 +1,6 @@
 # Changelog
 
-## [v1.0.0] - 2026-11-17
+## [v0.1.0] - 2026-12-23
 
 -   Added: blok "WOZ-objecten overzicht" (`owc-woz/woz-objects-table`) met WOZ-object, meest recente waardepeildatum en vastgestelde waarde
 -   Added: eHerkenning-route: alle WOZ-objecten van het KvK-nummer, met paginering

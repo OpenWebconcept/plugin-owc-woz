@@ -1,0 +1,51 @@
+publiccodeYmlVersion: '0.2'
+
+name: 'plugin-owc-woz'
+applicationSuite: 'OpenWebconcept'
+url: 'https://github.com/OpenWebconcept/plugin-owc-woz'
+releaseDate: '2026-12-23'
+
+platforms:
+    - 'web'
+
+categories:
+    - 'application-development'
+
+developmentStatus: 'development'
+
+softwareType: 'softwareAddon'
+
+description:
+    en:
+        genericName: 'OWC WOZ'
+        shortDescription: 'Shows the WOZ data of the logged-in user'
+        longDescription: 'Shows the WOZ data (property valuation) of the user logged in with DigiD or eHerkenning, via the Haal Centraal WOZ API of iConnect'
+    nl:
+        genericName: 'OWC WOZ'
+        shortDescription: 'Toont de WOZ-gegevens van de ingelogde gebruiker'
+        longDescription: 'Toont de WOZ-gegevens van de met DigiD of eHerkenning ingelogde gebruiker, via de Haal Centraal WOZ-API van iConnect'
+
+legal:
+    license: 'EUPL-1.2'
+    repoOwner: 'Yard | Digital Agency'
+
+dependsOn:
+    open:
+        - name: 'WordPress'
+          versionMin: '6.5'
+    proprietary:
+        - name: 'Gravity Forms'
+          versionMin: '2.7'
+
+intendedAudience:
+    countries:
+        - nl
+    scope:
+        - government
+
+maintenance:
+    contractors:
+        - name: 'Yard | Digital Agency'
+          website: 'https://www.yard.nl'
+          email: 'owc@yard.nl'
+    type: 'contract'

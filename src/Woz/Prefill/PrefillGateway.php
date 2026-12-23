@@ -131,7 +131,7 @@ class PrefillGateway
     }
 
     /**
-     * Getter value as string; '' when the getter does not exist (e.g. Prefill before v2.2.0).
+     * Getter value as string; '' when the getter does not exist (e.g. Prefill before v3.0.0).
      */
     private function string(object $object, string $method): string
     {
